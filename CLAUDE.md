@@ -165,7 +165,9 @@ comprobarlo en producción tras el despliegue.
   (`blog.sttok.com/recursos`), con el mismo slug, H1 y texto, sin reescribir.
   El texto está entre las marcas `texto-original` del MDX y
   `node scripts/check-glosario.mjs [url]` lo compara con la copia de
-  `content-migration/recursos/`. No se distingue de `/recursos`, que es el
+  `content-migration/recursos/`. Las únicas diferencias admitidas son las
+  correcciones revisadas de `content-migration/correcciones-glosario.json`
+  (original, corregido y motivo); su fecha es el `modificado` de la entrada. No se distingue de `/recursos`, que es el
   glosario breve de una frase por término.
 - **`blog.sttok.com` apunta a esta web** y el middleware responde a todas sus
   URLs con un solo 301 a www (`lib/blog-redirecciones.ts` y `.json`). Para que
