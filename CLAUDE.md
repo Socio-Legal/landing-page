@@ -167,8 +167,9 @@ comprobarlo en producción tras el despliegue.
   `node scripts/check-glosario.mjs [url]` lo compara con la copia de
   `content-migration/recursos/`. Las únicas diferencias admitidas son las
   correcciones revisadas de `content-migration/correcciones-glosario.json`
-  (original, corregido y motivo); su fecha es el `modificado` de la entrada. No se distingue de `/recursos`, que es el
-  glosario breve de una frase por término.
+  (original, corregido y motivo); su fecha es el `modificado` de la entrada.
+  No se distingue de `/recursos`, que es el glosario breve de una frase por
+  término.
 - **`blog.sttok.com` apunta a esta web** y el middleware responde a todas sus
   URLs con un solo 301 a www (`lib/blog-redirecciones.ts` y `.json`). Para que
   no haya cadena, `skipTrailingSlashRedirect` desactiva la barra final de Next
