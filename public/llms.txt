@@ -120,23 +120,49 @@ Funcionalidades con coste adicional: mercado secundario y mercado de incentivos,
 - Glosario: ¿Qué es y cómo se calcula el derecho de adquisición preferente?: https://www.sttok.com/glosario-societario/que-es-y-como-se-calcula-el-derecho-de-adquisicion-preferente
 - Glosario: Plazo de los socios para responder al ejercicio del derecho de adquisición preferente: https://www.sttok.com/glosario-societario/cual-es-el-plazo-que-tienen-uno-socios-para-responder-al-ejercicio-de-su-derecho-de-adquisicion-preferente
 - Glosario: Derecho de adquisición preferente: ejemplo en una sociedad limitada: https://www.sttok.com/glosario-societario/derecho-de-adquisicion-preferente-ejemplo-sociedad-limitada
+- Glosario: Planificar una compraventa de acciones o participaciones: https://www.sttok.com/glosario-societario/planificar-una-compraventa-de-acciones-o-participaciones
+- Glosario: La ampliación de capital y sus características: https://www.sttok.com/glosario-societario/la-ampliacion-de-capital-y-sus-caracteristicas
+- Glosario: Procedimiento para realizar una ampliación de capital: https://www.sttok.com/glosario-societario/procedimiento-para-realizar-una-ampliacion-de-capital
 - Glosario: Calcular una ampliación de capital: https://www.sttok.com/glosario-societario/calcular-una-ampliacion-de-capital
+- Glosario: Cómo realizar una ronda de inversión: https://www.sttok.com/glosario-societario/como-realizar-una-ronda-de-inversion
 - Glosario: Ampliación de capital con distintas valoraciones: https://www.sttok.com/glosario-societario/ampliacion-de-capital-con-distintas-valoraciones
 - Glosario: Calcular la dilución en una ampliación de capital: https://www.sttok.com/glosario-societario/calcular-la-dilucion-en-una-ampliacion-de-capital
+- Glosario: Mantener el porcentaje de un socio en una ampliación de capital: https://www.sttok.com/glosario-societario/mantener-el-porcentaje-de-un-socio-en-una-ampliacion-de-capital
+- Glosario: Sistemas de protección de los socios en una ampliación de capital: https://www.sttok.com/glosario-societario/sistemas-de-proteccion-que-tienen-los-socios-en-una-ampliacion-de-capital
 - Glosario: Dar cumplimiento al derecho de suscripción preferente: https://www.sttok.com/glosario-societario/dar-cumplimiento-al-derecho-de-suscripcion-preferente
 - Glosario: Cómo calcular el precio de una participación en una ronda de financiación: https://www.sttok.com/glosario-societario/como-calcular-el-precio-de-una-participacion-en-una-ronda-de-financiacion
+- Glosario: ¿Qué es una nota convertible?: https://www.sttok.com/glosario-societario/que-es-una-nota-convertible
+- Glosario: Características de una nota convertible: https://www.sttok.com/glosario-societario/caractaeristicas-de-una-nota-convertible
+- Glosario: Calcular una nota convertible: https://www.sttok.com/glosario-societario/calcular-una-nota-convertible
+- Glosario: Cómo calcular una nota convertible con Sttok: https://www.sttok.com/glosario-societario/como-calcular-una-nota-convertible
+- Glosario: Ventajas de la nota convertible respecto a la ampliación de capital: https://www.sttok.com/glosario-societario/ventajas-de-la-nota-convertible-respecto-a-la-ampliacion-de-capital
 - Glosario: Diferencias entre una nota convertible y un préstamo participativo: https://www.sttok.com/glosario-societario/diferencias-entre-una-nota-convertible-y-un-prestamo-participativo
 - Glosario: Cómo se presenta el libro de socios al Registro Mercantil: https://www.sttok.com/glosario-societario/como-se-presenta-el-libro-de-socios-al-registro-mercantil
 - Glosario: Cómo preparar un libro de socios: https://www.sttok.com/glosario-societario/como-preparar-un-libro-de-socios
+- Glosario: Cómo hacer un split o desdoblamiento: https://www.sttok.com/glosario-societario/como-hacer-un-split-o-desdoblamiento
 - Glosario: Software para gestionar el libro de socios: https://www.sttok.com/glosario-societario/software-para-gestion-de-libro-de-socios-por-que-excel-ya-no-es-suficiente-para-gestionar-participaciones
+- Glosario: Por qué los departamentos jurídicos siguen perdiendo tiempo con Excel: https://www.sttok.com/glosario-societario/por-que-los-departamentos-juridicos-siguen-perdiendo-tiempo-con-excel-y-como-solucionarlo
 - Glosario: ¿Qué libros de actas tiene una empresa?: https://www.sttok.com/glosario-societario/que-libros-de-actas-tiene-una-empresa
 - Glosario: ¿Qué es el libro de actas de una empresa?: https://www.sttok.com/glosario-societario/que-es-el-libro-de-actas-de-una-empresa
-- Glosario: ¿Qué es el cliff?: https://www.sttok.com/glosario-societario/que-es-el-cliff
-- Glosario: Preparar un plan de phantom shares o stock options: https://www.sttok.com/glosario-societario/preparar-un-plan-de-phantom-shares-o-stock-options
-- Glosario: Modelo y condiciones de un plan de phantom shares y stock options: https://www.sttok.com/glosario-societario/modelo-y-condiciones-de-un-plan-de-phantom-shares-y-stock-options
+- Glosario: ¿Qué son las phantom shares y las stock options?: https://www.sttok.com/glosario-societario/que-son-las-phantom-shares-y-las-stock-options
 - Glosario: Diferencias y ventajas entre las phantom shares y las stock options: https://www.sttok.com/glosario-societario/diferencias-y-ventajas-entre-las-phantom-shares-y-las-stock-options
+- Glosario: ¿Qué es el vesting?: https://www.sttok.com/glosario-societario/que-es-el-vesting
+- Glosario: ¿Qué es el cliff?: https://www.sttok.com/glosario-societario/que-es-el-cliff
+- Glosario: ¿Qué es el strike price y cómo funciona?: https://www.sttok.com/glosario-societario/que-es-el-strike-price-y-como-funciona
+- Glosario: ¿Qué son los warrants?: https://www.sttok.com/glosario-societario/que-son-los-warrants
+- Glosario: Preparar un plan de phantom shares o stock options: https://www.sttok.com/glosario-societario/preparar-un-plan-de-phantom-shares-o-stock-options
+- Glosario: Cómo dar de alta un plan de phantom shares o stock options en Sttok: https://www.sttok.com/glosario-societario/como-preparar-un-plan-de-phantom-shares-o-stock-options
+- Glosario: Modelo y condiciones de un plan de phantom shares y stock options: https://www.sttok.com/glosario-societario/modelo-y-condiciones-de-un-plan-de-phantom-shares-y-stock-options
+- Glosario: Qué tener en cuenta al dar stock options o phantom shares a los empleados: https://www.sttok.com/glosario-societario/que-has-de-tener-en-cuenta-como-emprendedor-cuando-quieres-dar-stock-options-o-phantoms-a-tus-empleados
 - Glosario: Pactos de prohibición temporal de venta y cláusulas antibloqueo: https://www.sttok.com/glosario-societario/pactos-de-prohibicion-temporal-de-venta-y-clausulas-anti-bloqueo
+- Glosario: Derechos de tag along y drag along: https://www.sttok.com/glosario-societario/derechos-de-tag-along-y-drag-along
+- Glosario: Derecho de separación del socio: https://www.sttok.com/glosario-societario/derecho-de-separacion-del-socio
+- Glosario: Las juntas telemáticas o digitales: https://www.sttok.com/glosario-societario/las-juntas-telematicas-o-digitales
+- Glosario: Cómo convocar una junta telemática o digital: https://www.sttok.com/glosario-societario/como-convocar-una-junta-telematica-o-digital
+- Glosario: Cómo notificar la convocatoria de la junta a los socios: https://www.sttok.com/glosario-societario/como-notificar-la-convocatoria-de-la-junta-a-los-socios
 - Glosario: Aplicación del resultado: https://www.sttok.com/glosario-societario/aplicacion-de-resultado
+- Glosario: Reparto de dividendos: https://www.sttok.com/glosario-societario/reparto-de-dividendos
+- Glosario: Cómo se reparten los dividendos: https://www.sttok.com/glosario-societario/como-se-reparten-los-dividendos
 - Comparativa con Excel: https://www.sttok.com/sttok-vs-excel
 - Comparativas de software para libro de socios, juntas y consejo: https://www.sttok.com/comparativas
 - Comparativa con Carta: https://www.sttok.com/comparativas/sttok-vs-carta
