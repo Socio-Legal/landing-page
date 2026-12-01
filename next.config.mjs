@@ -31,8 +31,6 @@ const ES_TO_FOLDER = {
   "/testimonios": "/testimonials",
   // Precios
   "/precios": "/pricing",
-  // Recursos
-  "/recursos": "/resources",
   // Legales
   "/aviso-legal": "/disclaimer",
   "/privacidad": "/privacy",

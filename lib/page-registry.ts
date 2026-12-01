@@ -27,13 +27,13 @@ import PagePortalDelInversor from "@/app/(es)/solutions/investors-dashboard/page
 import PagePrecios from "@/app/(es)/pricing/page";
 import PagePrivacidad from "@/app/(es)/(legal)/privacy/page";
 import PageProducto from "@/app/(es)/(product)/product/page";
-import PageRecursos from "@/app/(es)/resources/page";
 import PageSimulador from "@/app/(es)/(product)/operation-drafts/page";
 import PageSobreNosotros from "@/app/(es)/sobre-nosotros/page";
 import PageStartups from "@/app/(es)/solutions/startups/page";
 import PageSttokVsExcel from "@/app/(es)/sttok-vs-excel/page";
 import PageTestimonios from "@/app/(es)/testimonials/page";
 import FeaturesPageEn from "@/components/product/features-page-en";
+import ResourcesPageEn from "@/components/resources/resources-page-en";
 import type { Locale } from "@/lib/locales";
 
 /**
@@ -241,8 +241,10 @@ export const PAGE_REGISTRY: Record<string, PageEntry> = {
     },
     softwareApplication: true,
   },
-  "/recursos": {
-    Component: PageRecursos,
+  // El castellano lo sirve app/glosario-societario (MDX), con las mismas
+  // definiciones breves; esta entrada solo da /en/resources.
+  "/glosario-societario": {
+    Component: ResourcesPageEn,
     meta: {
       en: {
         title: "Corporate glossary — cap table, phantom shares, vesting and more",
