@@ -1,0 +1,27 @@
+# resources.sttok.com: subdominio sin contenido (página por defecto de
+# DreamHost, indexada por Google). Todo va con un solo 301 al glosario de
+# www.sttok.com. Va en la raíz del sitio resources.sttok.com en DreamHost.
+
+Options -Indexes -MultiViews
+DirectoryIndex disabled
+DirectorySlash Off
+
+# Si mod_rewrite faltara, nada se sirve: mejor un 403 que un archivo.
+<IfModule !mod_rewrite.c>
+  Require all denied
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+
+RewriteEngine On
+
+# Renovación del certificado de Let's Encrypt: se sirve tal cual.
+RewriteRule ^\.well-known/acme-challenge/[A-Za-z0-9_-]+$ - [L]
+
+RewriteRule ^robots\.txt$ https://www.sttok.com/robots.txt [R=301,L,NC,QSD]
+RewriteRule (^|/)[^/]*sitemap[^/]*\.xml$ https://www.sttok.com/sitemap.xml [R=301,L,NC,QSD]
+
+# Todo lo demás, también la portada.
+RewriteRule ^ https://www.sttok.com/glosario-societario [R=301,L,QSD]

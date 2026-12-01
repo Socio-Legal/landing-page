@@ -2,7 +2,7 @@ export const metadata = {
   title:
     "TaxDown gestiona sus planes de incentivos y su libro de socios con Sttok", // ej., "Nombre del Producto"
   description:
-    "TaxDown utiliza Sttok para la gestión de Planes de Incentivos de forma útil. Además para gestión societaria también Libro de Socios y Juntas de accionistas, etc.", // ej., "Una breve descripción del producto o servicio"
+    "TaxDown, la aplicación para hacer la declaración de la renta, usa Sttok desde 2022 para sus planes de incentivos, el libro de socios, las juntas y la firma electrónica.",
   keywords:
     "TaxDown, Sttok, TaxDown y Sttok, Libro de socios, planes de incentivos, clientes de sttok", // ej., "palabra_clave1, palabra_clave2, palabra_clave3"
 };
