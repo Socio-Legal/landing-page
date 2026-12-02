@@ -49,12 +49,14 @@ export function destinoBlog(pathname: string): string {
 }
 
 /**
- * Destino de /recursos/<slug> en www.sttok.com, donde vivieron los artículos
- * antes de pasar al subdominio. /recursos a secas es el glosario breve de esta
- * web y no se redirige: devuelve null.
+ * Destino de /recursos[/<slug>] en www.sttok.com. /recursos fue el glosario
+ * breve, hoy dentro de la portada de /glosario-societario, y /recursos/<slug>
+ * donde vivieron los artículos antes de pasar al subdominio. /resources era la
+ * carpeta interna de /recursos. Cualquier otra ruta devuelve null.
  */
 export function destinoRecursosWww(pathname: string): string | null {
   const s = segmentos(pathname);
-  if (s[0] !== "recursos" || s.length < 2) return null;
+  if (s[0] === "resources" && s.length === 1) return MAPA.porDefecto;
+  if (s[0] !== "recursos") return null;
   return porSlug(s[1]) ?? MAPA.porDefecto;
 }

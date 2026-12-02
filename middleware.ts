@@ -39,7 +39,8 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(`${BASE_URL}${destinoBlog(pathname)}`, 301);
   }
 
-  // Artículos que vivieron en www.sttok.com/recursos/<slug>.
+  // /recursos (el antiguo glosario breve) y los artículos que vivieron en
+  // www.sttok.com/recursos/<slug>.
   const recursos = destinoRecursosWww(pathname);
   if (recursos) {
     return NextResponse.redirect(new URL(recursos, request.url), 301);

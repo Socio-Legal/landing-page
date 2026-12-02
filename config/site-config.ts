@@ -231,12 +231,6 @@ export const siteConfig = {
         },
         { id: 12, title: "menu.Pricing", url: routes.PRICING },
         {
-          id: 121,
-          title: "menu.Resources",
-          url: "/glosario-societario",
-          alt: "Glosario societario: conceptos de derecho de sociedades",
-        },
-        {
           // Externo y con su propia versión inglesa: localizedHref no la
           // conoce, así que el pie usa urlEn en /en.
           id: 129,
@@ -248,7 +242,7 @@ export const siteConfig = {
         {
           id: 122,
           title: "menu.Glossary",
-          url: "/recursos",
+          url: "/glosario-societario",
           alt: "Glosario societario",
         },
         {

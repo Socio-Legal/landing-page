@@ -168,8 +168,10 @@ comprobarlo en producción tras el despliegue.
   `content-migration/recursos/`. Las únicas diferencias admitidas son las
   correcciones revisadas de `content-migration/correcciones-glosario.json`
   (original, corregido y motivo); su fecha es el `modificado` de la entrada.
-  No se distingue de `/recursos`, que es el glosario breve de una frase por
-  término.
+  Su portada incluye también las definiciones de una frase
+  (`<DefinicionesBreves />`, texto en `resources-glossary.json`), que eran la
+  página `/recursos`: hoy `/recursos` redirige a la portada y su gemela
+  inglesa es `/en/resources`, como `/funcionalidades` ↔ `/en/features`.
 - **`blog.sttok.com` apunta a esta web** y el middleware responde a todas sus
   URLs con un solo 301 a www (`lib/blog-redirecciones.ts` y `.json`). Para que
   no haya cadena, `skipTrailingSlashRedirect` desactiva la barra final de Next

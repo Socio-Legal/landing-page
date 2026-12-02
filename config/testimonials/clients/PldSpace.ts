@@ -2,7 +2,7 @@ export const metadata = {
   title:
     "PLD Space utiliza Sttok para gestionar su portal del Inversor, libro de socios y planes de incentivos.", // ej., "Nombre del Producto"
   description:
-    "TaxDown utiliza Sttok para la gestión de Planes de Incentivos de forma útil. Además para gestión societaria también Libro de Socios y Juntas de accionistas, etc.", // ej., "Una breve descripción del producto o servicio"
+    "PLD Space, que desarrolla cohetes reutilizables en Elche, usa Sttok desde 2023 para el portal del inversor, el libro de socios, los planes de incentivos y las juntas.",
   keywords:
     "PLD, Sttok, PLD Space y Sttok, Libro de socios, planes de incentivos, clientes de Sttok", // ej., "palabra_clave1, palabra_clave2, palabra_clave3"
 };

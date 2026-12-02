@@ -114,7 +114,6 @@ const PAGES: Record<string, { label: Label; section?: SectionKey }> = {
   // Resto de secciones principales
   "/testimonios": { label: { es: "Testimonios", en: "Testimonials" } },
   "/precios": { label: { es: "Precios", en: "Pricing" } },
-  "/recursos": { label: { es: "Recursos", en: "Resources" } },
   "/sobre-nosotros": { label: { es: "Sobre nosotros", en: "About" } },
   "/demo": { label: { es: "Demo", en: "Demo" } },
   "/sttok-vs-excel": { label: "Sttok vs Excel" },
@@ -166,7 +165,10 @@ function toEsPath(pathname: string): string {
 type Crumb = { name: string; path: string };
 
 /** Portadas de content/ con versión inglesa (ROUTE_MAP): su nombre en inglés. */
-const SECTION_EN: Record<string, string> = { funcionalidades: "Features" };
+const SECTION_EN: Record<string, string> = {
+  funcionalidades: "Features",
+  "glosario-societario": "Corporate glossary",
+};
 
 /** Migas de una ruta, de la home a la pagina actual. Vacio en la home. */
 export function breadcrumbTrail(pathname: string, locale: Locale): Crumb[] {
