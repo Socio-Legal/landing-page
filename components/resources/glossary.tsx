@@ -31,7 +31,7 @@ const Glossary: FC = () => {
     "@context": "https://schema.org",
     "@type": "DefinedTermSet",
     name: t("header.title"),
-    url: `https://www.sttok.com${localizedHref("/recursos", locale)}`,
+    url: `https://www.sttok.com${localizedHref("/glosario-societario", locale)}`,
     inLanguage: locale,
     hasDefinedTerm: terms.map((item) => ({
       "@type": "DefinedTerm",

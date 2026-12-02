@@ -26,7 +26,6 @@ const MAIN_ROUTES = [
   "/portal-del-inversor",
   "/testimonios",
   "/precios",
-  "/recursos",
   "/sobre-nosotros",
   "/sttok-vs-excel",
 ];
@@ -88,7 +87,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: lastCommitDate(doc.file) ?? undefined,
       changeFrequency: "monthly" as const,
       priority: doc.name === "index" ? 0.8 : 0.7,
-      // Solo /funcionalidades tiene gemela inglesa (el catálogo, /en/features).
+      // Gemelas inglesas: /funcionalidades (/en/features) y
+      // /glosario-societario (/en/resources).
       ...(ROUTE_MAP[doc.url]
         ? {
             alternates: {

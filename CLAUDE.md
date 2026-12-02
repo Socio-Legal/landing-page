@@ -165,8 +165,10 @@ comprobarlo en producción tras el despliegue.
   (`blog.sttok.com/recursos`), con el mismo slug, H1 y texto, sin reescribir.
   El texto está entre las marcas `texto-original` del MDX y
   `node scripts/check-glosario.mjs [url]` lo compara con la copia de
-  `content-migration/recursos/`. No se distingue de `/recursos`, que es el
-  glosario breve de una frase por término.
+  `content-migration/recursos/`. Su portada incluye también las definiciones
+  de una frase (`<DefinicionesBreves />`, texto en `resources-glossary.json`),
+  que eran la página `/recursos`: hoy `/recursos` redirige a la portada y su
+  gemela inglesa es `/en/resources`, como `/funcionalidades` ↔ `/en/features`.
 - **`blog.sttok.com` apunta a esta web** y el middleware responde a todas sus
   URLs con un solo 301 a www (`lib/blog-redirecciones.ts` y `.json`). Para que
   no haya cadena, `skipTrailingSlashRedirect` desactiva la barra final de Next

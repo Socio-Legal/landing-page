@@ -17,7 +17,6 @@ export const routes = {
   TESTIMONIALS: "/testimonios",
   TESTIMONIALS_CLIENT: "/testimonios/:client",
   PRICING: "/precios",
-  RESOURCES: "/recursos",
   LEGAL_DISCLAIMER: "/aviso-legal",
   LEGAL_PRIVACY_COOKIES: "/privacidad",
   LEGAL_SECURITY_POLICY: "/politica-seguridad",

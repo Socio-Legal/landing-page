@@ -98,6 +98,10 @@ const urls = [
   "https://blog.sttok.com/RECURSOS/QUE-ES-EL-CLIFF/",
   // Donde vivieron antes: www.sttok.com/recursos/<slug>, con y sin barra.
   ...slugsPost.flatMap((s) => [`${WWW}/recursos/${s}`, `${WWW}/recursos/${s}/`]),
+  // El glosario breve, hoy dentro de /glosario-societario, y su carpeta interna.
+  `${WWW}/recursos`,
+  `${WWW}/recursos/`,
+  `${WWW}/resources`,
 ];
 const unicas = [...new Set(urls)];
 

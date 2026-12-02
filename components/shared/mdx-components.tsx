@@ -3,6 +3,7 @@ import path from "node:path";
 
 import ImagenTema from "@/components/shared/imagen-tema";
 import CatalogoFuncionalidades from "@/components/shared/catalogo-funcionalidades";
+import DefinicionesBreves from "@/components/resources/definiciones-breves";
 import Link from "next/link";
 import VideoTema from "@/components/shared/video-tema";
 import { animacion } from "@/lib/animaciones";
@@ -180,6 +181,7 @@ export const mdxComponents: MDXComponents = {
   Captura,
   Catalogo: CatalogoFuncionalidades,
   Definicion,
+  DefinicionesBreves,
   Relacionada,
   h1: (props) => (
     <h1

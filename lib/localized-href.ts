@@ -21,7 +21,8 @@ export const ROUTE_MAP: Record<string, string> = {
   "/portal-del-inversor": "/en/solutions/investors-dashboard",
   "/testimonios": "/en/testimonials",
   "/precios": "/en/pricing",
-  "/recursos": "/en/resources",
+  // Las definiciones breves: en castellano, dentro de la portada del glosario.
+  "/glosario-societario": "/en/resources",
   "/sobre-nosotros": "/en/about",
   "/sttok-vs-excel": "/en/sttok-vs-excel",
   "/aviso-legal": "/en/disclaimer",
