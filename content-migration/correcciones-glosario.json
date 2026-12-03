@@ -1,0 +1,338 @@
+{
+  "_nota": "Correcciones al texto migrado del blog de WordPress. Cada cambio sustituye «original» por «corregido» dentro de las marcas texto-original del MDX; scripts/check-glosario.mjs los aplica a la copia de content-migration/recursos antes de comparar. «fecha» pasa a ser el dateModified de la entrada.",
+  "cual-es-el-plazo-que-tienen-uno-socios-para-responder-al-ejercicio-de-su-derecho-de-adquisicion-preferente": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "La LSC no fija un plazo mínimo de un mes. Sin regla estatutaria, en la limitada el socio puede transmitir si en tres meses la sociedad no le comunica quién adquiere (art. 107.2.f LSC).",
+        "original": "En ausencia de un plazo establecido en los estatutos, **la ley establece un plazo mínimo de un mes a partir de la notificación de la venta por parte del socio vendedor.**",
+        "corregido": "En ausencia de un plazo establecido en los estatutos, **en la sociedad limitada la sociedad tiene tres meses desde que el socio le comunica su propósito de vender para indicarle quién adquirirá las participaciones; si no lo hace, el socio puede venderlas en las condiciones comunicadas (artículo 107.2.f de la Ley de Sociedades de Capital).**"
+      }
+    ]
+  },
+  "que-es-y-como-se-calcula-el-derecho-de-adquisicion-preferente": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "La adquisición preferente recae sobre las participaciones o acciones que otro socio quiere transmitir; la preferencia sobre las nuevas es la asunción o suscripción preferente (art. 304 LSC).",
+        "original": "la prioridad para adquirir nuevas acciones o participaciones antes de que se ofrezcan a terceros.",
+        "corregido": "la prioridad para adquirir las acciones o participaciones que otro socio quiera transmitir antes de que se vendan a terceros."
+      },
+      {
+        "motivo": "Mismo error en el resumen.",
+        "original": "tengan la primera oportunidad de comprar nuevas acciones o participaciones antes de que se ofrezcan a personas ajenas a la empresa.",
+        "corregido": "tengan la primera oportunidad de comprar las acciones o participaciones que otro socio quiera vender antes de que se ofrezcan a personas ajenas a la empresa."
+      }
+    ]
+  },
+  "derecho-de-adquisicion-preferente-ejemplo-sociedad-limitada": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "Frase cortada en el original («Si no»).",
+        "original": "Tienen un plazo determinado, generalmente establecido en los estatutos de la sociedad, para ejercer este derecho. Si no",
+        "corregido": "Tienen un plazo determinado, generalmente establecido en los estatutos de la sociedad, para ejercer este derecho."
+      }
+    ]
+  },
+  "pactos-de-prohibicion-temporal-de-venta-y-clausulas-anti-bloqueo": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "«Look-Up» por «lock-up».",
+        "original": "**¿Qué es un pacto de prohibición temporal de venta o Look-Up?**",
+        "corregido": "**¿Qué es un pacto de prohibición temporal de venta o lock-up?**"
+      },
+      {
+        "motivo": "«Look-Up» por «lock-up».",
+        "original": "también conocidos como “Look-Up”,",
+        "corregido": "también conocidos como “lock-up”,"
+      },
+      {
+        "motivo": "El art. 108.4 LSC regula una cláusula estatutaria de la limitada, no un pacto parasocial, y fija desde cuándo se cuentan los cinco años.",
+        "original": "El Look-Up está regulado en el [artículo 108.4 de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544&p=20230509&tn=1#a108), en el que se establece que dicho pacto no podrá tener una duración superior a 5 años.",
+        "corregido": "En la sociedad limitada, el [artículo 108.4 de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544&p=20230509&tn=1#a108) permite que los estatutos prohíban la transmisión voluntaria de participaciones durante un máximo de 5 años, contados desde la constitución de la sociedad o, para las participaciones de una ampliación, desde la escritura de su ejecución."
+      }
+    ]
+  },
+  "calcular-una-ampliacion-de-capital": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "La fórmula y el resultado: se divide el importe del crédito por el nominal y salen acciones, no euros.",
+        "original": "**Número de acciones** = valor nominal / valor nominal por participación → 600.000€ / 6€ = **100.000€**",
+        "corregido": "**Número de acciones** = importe del crédito / valor nominal por acción → 600.000€ / 6€ = **100.000 acciones**"
+      },
+      {
+        "motivo": "El enunciado (pre-money de 16M) no casaba con el cálculo (12M / 600.000). Con 6M sobre las 300.000 acciones que hay tras el ejemplo 1, el resto de cifras del ejemplo es correcto.",
+        "original": "la **valoración pre-money de la sociedad es de 16M.**",
+        "corregido": "la **valoración pre-money de la sociedad es de 6M.**"
+      },
+      {
+        "motivo": "Mismo ajuste en la fórmula.",
+        "original": "**Price per share** = valor de la sociedad / número de acciones → 12M / 600.000 = **20€**",
+        "corregido": "**Price per share** = valor de la sociedad / número de acciones → 6M / 300.000 (las 200.000 iniciales y las 100.000 del ejemplo 1) = **20€**"
+      },
+      {
+        "motivo": "Son acciones, no euros.",
+        "original": "1.5M / 20 = **75.000€**",
+        "corregido": "1.5M / 20 = **75.000 acciones**"
+      }
+    ]
+  },
+  "ampliacion-de-capital-con-distintas-valoraciones": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "El precepto citado es del Reglamento del Registro Mercantil, no de la LSC (el enlace ya apuntaba al RRM).",
+        "original": "[**artículo 198.2 de la Ley de Sociedades de Capital**](https://www.boe.es/buscar/act.php?id=BOE-A-1996-17533&p=20230614&tn=1#a198)",
+        "corregido": "[**artículo 198 del Reglamento del Registro Mercantil**](https://www.boe.es/buscar/act.php?id=BOE-A-1996-17533&p=20230614&tn=1#a198)"
+      },
+      {
+        "motivo": "12.100.000 euros, no millones de euros.",
+        "original": "**12.100.000 millones de euros.**",
+        "corregido": "**12.100.000 euros.**"
+      }
+    ]
+  },
+  "calcular-la-dilucion-en-una-ampliacion-de-capital": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "El mecanismo antidilución de la ampliación es el derecho de preferencia (asunción o suscripción preferente, art. 304 LSC), no la adquisición preferente, que opera en las transmisiones.",
+        "original": "**El derecho de adquisición preferente de acciones o participaciones:** Es un derecho que funciona como cláusula antidilución. El derecho de adquisición preferente tiene por objeto otorgar a uno o varios socios un derecho que les permita adquirir las acciones de forma preferente. Dicho derecho cobra sentido en la compraventa de acciones o en una ampliación de capital y serviría como mecanismo antidilución, ya que daría la posibilidad a los socios que tengan el derecho a comprar las acciones o participaciones que quieran venderse o a aportar más capital de forma preferente respecto a los demás socios y terceros interesados.",
+        "corregido": "**El derecho de preferencia en la ampliación (asunción o suscripción preferente):** Es un derecho que funciona como cláusula antidilución. En los aumentos de capital con aportaciones dinerarias, cada socio puede asumir o suscribir un número de nuevas participaciones o acciones proporcional al que ya tiene, antes que terceros ([artículo 304 de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a304)), lo que le permite mantener su porcentaje."
+      }
+    ]
+  },
+  "dar-cumplimiento-al-derecho-de-suscripcion-preferente": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "El párrafo repetía la definición de la adquisición preferente.",
+        "original": "El derecho de adquisición preferente tiene por objeto otorgar a uno o varios socios un derecho que les permita adquirir las acciones de forma preferente. Dicho derecho cobra sentido en la compraventa de acciones o en una ampliación de capital y serviría como mecanismo antidilución, ya que daría la posibilidad a los socios que tengan el derecho a comprar las acciones o participaciones que quieran venderse o a aportar más capital de forma preferente respecto a los demás socios y terceros interesados.",
+        "corregido": "Permite a cada socio asumir o suscribir, en proporción a su participación y antes que terceros, las nuevas participaciones o acciones que se emitan en un aumento de capital con aportaciones dinerarias ([artículo 304 de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a304))."
+      },
+      {
+        "motivo": "La resolución enlazada (BOE-A-2020-6794) trata un depósito de cuentas. El art. 304.1 LSC limita la preferencia a las aportaciones dinerarias y el 304.2 la excluye en la conversión de obligaciones: no hay preferencia en la compensación de créditos ni al convertir notas.",
+        "original": "Es por ello por lo que la mayoría de la doctrina entendía que en una ampliación de capital por compensación de créditos no existía derecho de suscripción preferente. Sin embargo, la [Resolución de la Dirección General de Seguridad jurídica y fe pública de 7 de febrero de 2020](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-6794)  ha resuelto otra cosa, en cuanto ha determinado que habrá derecho de suscripción preferente cuando se cumplan los siguientes requisitos: \n\n1.  El aumento de capital deberá realizarse **emitiendo nuevas acciones o participaciones sociales.**\n\n2.  El contravalor deberá ser una **aportación dineraria.**\n\nA raíz de dicha resolución, vemos que el derecho de suscripción preferente **también puede darse en una ampliación de capital por compensación de créditos.** Por lo tanto, en el caso de las notas o préstamos convertibles también existirá dicho derecho.",
+        "corregido": "Es por ello por lo que hay derecho de suscripción preferente cuando se cumplen los siguientes requisitos:\n\n1.  El aumento de capital deberá realizarse **emitiendo nuevas acciones o participaciones sociales.**\n\n2.  El contravalor deberá ser una **aportación dineraria.**\n\nEn una ampliación de capital **por compensación de créditos no existe derecho de suscripción preferente**, y tampoco en la conversión de obligaciones en acciones ([artículo 304.2 de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544#a304)). Por lo tanto, al convertir notas o préstamos convertibles no existirá dicho derecho."
+      }
+    ]
+  },
+  "diferencias-entre-una-nota-convertible-y-un-prestamo-participativo": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "En la compensación de créditos el acreedor no condona la deuda: aporta su crédito.",
+        "original": "que se traduce en que el acreedor condona la deuda a la sociedad pidiendo a cambio que su crédito pase a formar parte del capital social de la compañía.",
+        "corregido": "que se traduce en que el acreedor aporta a la sociedad su crédito contra ella y recibe a cambio participaciones o acciones nuevas."
+      },
+      {
+        "motivo": "El préstamo participativo es patrimonio neto solo a efectos de reducción de capital y liquidación (art. 20.1.d del Real Decreto-ley 7/1996); en el balance sigue siendo pasivo.",
+        "original": "Los préstamos participativos **formarán parte de los Fondos Propios del balance de la sociedad** (y no del pasivo como sería lógico pensar).",
+        "corregido": "Los préstamos participativos **se consideran patrimonio neto a efectos de reducción de capital y liquidación de sociedades** (artículo 20.1.d del Real Decreto-ley 7/1996), aunque en el balance siguen figurando en el pasivo."
+      }
+    ]
+  },
+  "diferencias-y-ventajas-entre-las-phantom-shares-y-las-stock-options": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "«Tributarán con una acción de liquidez» no tiene sentido.",
+        "original": "Las phantom shares tributarán con una acción de liquidez.",
+        "corregido": "Las phantom shares tributarán cuando se cobren, normalmente con un evento de liquidez."
+      }
+    ]
+  },
+  "aplicacion-de-resultado": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "Las pérdidas también se aplican.",
+        "original": "Por otro lado, si la sociedad hubiera obtenido pérdidas no podrá realizar ningún movimiento.",
+        "corregido": "Por otro lado, si la sociedad hubiera obtenido pérdidas, la junta también acordará su aplicación, normalmente a resultados negativos de ejercicios anteriores, para compensarlas con beneficios futuros."
+      },
+      {
+        "motivo": "La reserva legal solo se capitaliza en la parte que excede del 10 % del capital ya aumentado (art. 303.1 LSC).",
+        "original": "se podrá capitalizar la Reserva Legal mediante una ampliación de capital por capitalización de reservas.",
+        "corregido": "se podrá capitalizar la Reserva Legal mediante una ampliación de capital por capitalización de reservas, en la parte que exceda del 10% del capital ya aumentado (artículo 303.1 de la Ley de Sociedades de Capital)."
+      },
+      {
+        "motivo": "Frase cortada en el original.",
+        "original": "hasta que ésta alcance el 20% del Capital Social. Cuando la sociedad haya alcanzado dicho importe,",
+        "corregido": "hasta que ésta alcance el 20% del Capital Social."
+      },
+      {
+        "motivo": "Las reservas no forman parte del capital social: van junto a él en el patrimonio neto.",
+        "original": "que figura en el Capital Social,  dentro del **Patrimonio Neto de la sociedad**.",
+        "corregido": "que figura, junto al Capital Social, dentro del **Patrimonio Neto de la sociedad**."
+      },
+      {
+        "motivo": "Los doce meses del art. 276.3 LSC cuentan desde el acuerdo, no desde el acta.",
+        "original": "a contar desde la fecha del Acta de la Junta General.",
+        "corregido": "a contar desde la fecha del acuerdo de la Junta General."
+      }
+    ]
+  },
+  "que-libros-de-actas-tiene-una-empresa": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "El acta del consejo la firman el secretario y el presidente, no todos los asistentes.",
+        "original": "los acuerdos y las firmas de los participantes.",
+        "corregido": "los acuerdos y las firmas del secretario y del presidente."
+      },
+      {
+        "motivo": "El acta de la junta la firman el secretario y el presidente; los asistentes solo en la junta universal.",
+        "original": "los acuerdos y las firmas de los asistentes.",
+        "corregido": "los acuerdos y las firmas del secretario y del presidente."
+      }
+    ]
+  },
+  "que-es-el-libro-de-actas-de-una-empresa": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "El acta la firman el secretario y el presidente, como dice la propia entrada más abajo.",
+        "original": "Firma de los asistentes o autoridades competentes al final de cada acta.",
+        "corregido": "Firma del secretario y del presidente al final de cada acta."
+      }
+    ]
+  },
+  "derecho-de-separacion-del-socio": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "El derecho corresponde a quien no votó a favor, no solo a quien votó en contra (art. 346 LSC).",
+        "original": "En el caso de que el socio vote en contra a alguno de los siguientes acuerdos adoptados,",
+        "corregido": "En el caso de que el socio no vote a favor de alguno de los siguientes acuerdos adoptados,"
+      },
+      {
+        "motivo": "La separación por falta de dividendos es el art. 348 bis, no el 348.",
+        "original": "[artículo 348 de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544&p=20230629&tn=1#a348)",
+        "corregido": "[artículo 348 bis de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544&p=20230629&tn=1#a348bis)"
+      },
+      {
+        "motivo": "El requisito estaba al revés: hay separación si los dividendos de los últimos cinco años no llegan al 25 %. Falta además la protesta del socio en el acta, que la ley exige.",
+        "original": "-   El total de los dividendos distribuidos en los últimos 5 años sea mínimo el 25% de los beneficios distribuibles registrados",
+        "corregido": "-   El total de los dividendos distribuidos en los últimos 5 años no llegue al 25% de los beneficios distribuibles registrados\n-   El socio haya hecho constar en el acta su protesta por la insuficiencia de los dividendos"
+      }
+    ]
+  },
+  "las-juntas-telematicas-o-digitales": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "Los medios del art. 173.1 LSC no son alternativos: la web, si existe; si no, BORME y un diario de la provincia.",
+        "original": "que la **Junta se puede convocar** de las siguientes formas:",
+        "corregido": "que la **Junta se convoca** mediante anuncio en la página web de la sociedad, si está creada, inscrita y publicada; si no lo está, en el BORME y en uno de los diarios de mayor circulación de la provincia del domicilio social:"
+      },
+      {
+        "motivo": "El BORME es el Boletín Oficial del Registro Mercantil, no el BOE.",
+        "original": "A través de una **publicación en el BOE del Registro Mercantil**",
+        "corregido": "A través de una **publicación en el Boletín Oficial del Registro Mercantil (BORME)**"
+      },
+      {
+        "motivo": "El enlace al art. 182 bis apuntaba a un ancla equivocada.",
+        "original": "[artículo 182 bis de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544&p=20230509&tn=1#a1-2)",
+        "corregido": "[artículo 182 bis de la Ley de Sociedades de Capital](https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544&p=20230509&tn=1#a182bis)"
+      }
+    ]
+  },
+  "derechos-de-tag-along-y-drag-along": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "El tag along da a la minoría el derecho a vender con el mayoritario; no le prohíbe a este vender.",
+        "original": "el **socio mayoritario no podrá vender sus acciones o participaciones sin que los socios minoritarios también lo hagan**.",
+        "corregido": "el **socio mayoritario que venda sus acciones o participaciones tendrá que conseguir que el comprador ofrezca a los socios minoritarios comprar también las suyas en las mismas condiciones**."
+      }
+    ]
+  },
+  "mantener-el-porcentaje-de-un-socio-en-una-ampliacion-de-capital": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "La prima de emisión no mantiene el porcentaje: reduce la dilución. El porcentaje se mantiene acudiendo a la ampliación (art. 304 LSC).",
+        "original": "Para **mantener el porcentaje** igual para cada uno de los socios o para algún socio en particular, la sociedad deberá **realizar una ampliación de capital con prima de emisión.**",
+        "corregido": "Para **mantener el porcentaje**, cada socio tiene que acudir a la ampliación en proporción a su participación (derecho de preferencia del artículo 304 de la Ley de Sociedades de Capital). Si no acude, una **ampliación de capital con prima de emisión** reduce su dilución: el nuevo socio paga más por cada participación y recibe menos."
+      },
+      {
+        "motivo": "La prima va a su propia cuenta del patrimonio neto, no a reservas voluntarias, y no evita la dilución.",
+        "original": "Sin embargo, para mantener el porcentaje, **la sociedad deberá destinar una parte de la inversión a la partida de prima de emisión en las Reservas Voluntarias,** formando siempre parte del Patrimonio Neto. Con este mecanismo la sociedad logrará que los socios no vean modificado su porcentaje de participación en la sociedad, además de que la totalidad del dinero invertido seguirá incluida en el Patrimonio Neto.",
+        "corregido": "Sin embargo, con prima de emisión **la sociedad destina una parte de la inversión a la cuenta de prima de emisión,** que también forma parte del Patrimonio Neto. Con este mecanismo los socios ven diluido su porcentaje mucho menos que en una ampliación a valor nominal, y la totalidad del dinero invertido seguirá incluida en el Patrimonio Neto."
+      },
+      {
+        "motivo": "Mismo error.",
+        "original": "**una parte de la inversión irá destinada a Reservas** para no condicionar los porcentajes",
+        "corregido": "**una parte de la inversión irá destinada a la prima de emisión** para limitar la dilución"
+      },
+      {
+        "motivo": "Con 1M de pre-money y 20 € por acción, la sociedad tiene 50.000 acciones, no 200.000.",
+        "original": "está compuesta por 200.000 acciones con un Price per Share de 20€.",
+        "corregido": "está compuesta por 50.000 acciones con un Price per Share de 20€."
+      },
+      {
+        "motivo": "Son acciones, no euros.",
+        "original": "200.000 / 20 = **10.000€**",
+        "corregido": "200.000 / 20 = **10.000 acciones**"
+      },
+      {
+        "motivo": "40.000 €, no 400.000 €. La prima va a su propia cuenta y los fundadores sí se diluyen, aunque menos.",
+        "original": "de los cuales únicamente 400.000€ figuran en el capital social de la sociedad. Los restantes 160.000€ serán considerados como prima de emisión, incluyéndose en las Reservas Voluntarias de la sociedad. Con la prima de emisión los socios fundadores no verán diluida su participación en el capital social de la compañía.",
+        "corregido": "de los cuales únicamente 40.000€ figuran en el capital social de la sociedad. Los restantes 160.000€ serán considerados como prima de emisión, en su propia cuenta del Patrimonio Neto. Con la prima de emisión el nuevo socio recibe 10.000 acciones, el 16,7% de la sociedad; sin prima, a valor nominal, habría recibido 50.000, el 50%."
+      }
+    ]
+  },
+  "calcular-una-nota-convertible": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "Con un 20 % de descuento sobre 500 € el precio es 400 €, no 100 €; con el cap de 1,5M sobre 3M, 250 €. El prestamista convierte al más bajo.",
+        "original": "y el precio que pagará por cada acción o participación será de 100 euros (20% de 500 euros).",
+        "corregido": "y el precio que pagará por cada acción o participación será de 250 euros (500 euros × 1,5M / 3M), más bajo que los 400 euros que resultarían del descuento (500 euros menos el 20%)."
+      }
+    ]
+  },
+  "ventajas-de-la-nota-convertible-respecto-a-la-ampliacion-de-capital": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "El préstamo no requiere escritura, pero la conversión sí: es una ampliación de capital.",
+        "original": "no requiere escritura pública y, en consecuencia, no se tendrán que pagar los costes del notario que sí deberán abonarse en la ampliación de capital.",
+        "corregido": "no requiere escritura pública al concederse y, en consecuencia, los costes del notario se pagan una sola vez, cuando la nota se convierte mediante una ampliación de capital."
+      }
+    ]
+  },
+  "que-son-los-warrants": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "En una sociedad no cotizada el warrant no cotiza: es un derecho contractual de suscripción.",
+        "original": "son un instrumento financiero que cotiza en Bolsa y que",
+        "corregido": "son un instrumento financiero que puede cotizar en Bolsa (en una sociedad no cotizada, es un derecho pactado por contrato) y que"
+      }
+    ]
+  },
+  "por-que-los-departamentos-juridicos-siguen-perdiendo-tiempo-con-excel-y-como-solucionarlo": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "Dato de producto: la puesta en marcha lleva unas horas por sociedad.",
+        "original": "El proceso completo suele tomar 4-6 semanas, dependiendo de la complejidad de tu estructura societaria.",
+        "corregido": "La puesta en marcha lleva unas horas por sociedad, dependiendo de la complejidad de tu estructura societaria."
+      }
+    ]
+  },
+  "software-para-gestion-de-libro-de-socios-por-que-excel-ya-no-es-suficiente-para-gestionar-participaciones": {
+    "fecha": "2026-12-01T00:00:00Z",
+    "cambios": [
+      {
+        "motivo": "Dato de producto: la puesta en marcha lleva unas horas por sociedad.",
+        "original": "Proceso típico: 1-2 semanas dependiendo de la complejidad de tu estructura.",
+        "corregido": "Proceso típico: unas horas por sociedad, dependiendo de la complejidad de tu estructura."
+      }
+    ]
+  }
+}
