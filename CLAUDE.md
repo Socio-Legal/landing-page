@@ -158,6 +158,13 @@ comprobarlo en producción tras el despliegue.
   Googlebot y da 404; el middleware responde 301 a la página que la contiene
   (`lib/animaciones-paginas.json`, que regenera `pnpm build` con
   `scripts/animaciones-paginas.mjs`).
+- **next/image no usa el optimizador de Vercel.** `/_next/image` cobra por
+  transformación y, con la cuota agotada, Vercel respondía 402 y las imágenes
+  salían rotas. `lib/imagen-loader.ts` apunta a `/_img/<ruta>-<ancho>.webp`,
+  que `scripts/imagenes-webp.mjs` genera en `pnpm build` y `pnpm dev` (con
+  caché en `.next/cache`) para cada imagen de `public/`, en los anchos de
+  `lib/imagen-anchos.json`. Una imagen nueva no necesita nada más; no pongas
+  `unoptimized`.
 - `htmlLimitedBots: /.*/` (next.config.mjs) desactiva el streaming de
   metadata: sin él, React completa dos Suspense vacíos con un script que
   contiene `"/$"`, que Googlebot también reporta como 404.

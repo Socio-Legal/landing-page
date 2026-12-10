@@ -38,3 +38,5 @@ next-env.d.ts
 # Claude Code local
 .claude/
 
+# WebP de next/image, generados al compilar (scripts/imagenes-webp.mjs)
+/public/_img/

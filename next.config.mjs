@@ -1,3 +1,8 @@
+import { readFileSync } from "node:fs";
+
+// Anchos de next/image: los mismos que genera scripts/imagenes-webp.mjs.
+const IMAGEN_ANCHOS = JSON.parse(readFileSync(new URL("./lib/imagen-anchos.json", import.meta.url), "utf8"));
+
 /**
  * Slug publico castellano -> carpeta interna de app/ (con nombre en ingles).
  *
@@ -188,7 +193,13 @@ const nextConfig = {
   },
 
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Sin el optimizador de Vercel (/_next/image): con la cuota agotada
+    // respondía 402 y las imágenes salían rotas. lib/imagen-loader.ts apunta
+    // a los WebP que scripts/imagenes-webp.mjs genera al compilar.
+    loader: "custom",
+    loaderFile: "./lib/imagen-loader.ts",
+    deviceSizes: IMAGEN_ANCHOS.deviceSizes,
+    imageSizes: IMAGEN_ANCHOS.imageSizes,
     remotePatterns: [
       {
         protocol: "https",
