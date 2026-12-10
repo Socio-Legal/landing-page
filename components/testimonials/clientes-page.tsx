@@ -50,7 +50,7 @@ const LogoBlanco: FC<{ logo: LogoKey; className?: string }> = ({ logo, className
 const Foto: FC<{ src?: string; sizes: string }> = ({ src, sizes }) =>
   src ? (
     <>
-      <Image src={src} alt="" aria-hidden fill sizes={sizes} className="object-cover" />
+      <Image src={src} alt="" aria-hidden fill sizes={sizes} unoptimized className="object-cover" />
       <div className="absolute inset-0 bg-[rgba(13,18,30,0.45)]" />
     </>
   ) : (
