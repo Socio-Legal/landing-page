@@ -15,7 +15,7 @@
     },
     "button": {
       "text": "Visit Factorial",
-      "link": "https://factorialhr.es/"
+      "link": "https://factorial.es/"
     },
     "features": [
       {
@@ -39,8 +39,8 @@
   "content": {
     "title": "Factorial uses Sttok",
     "image": {
-      "light": "/clientes/factorial-producto.jpg",
-      "dark": "/clientes/factorial-producto.jpg"
+      "light": "/clientes/factorial-plataforma.jpg",
+      "dark": "/clientes/factorial-plataforma.jpg"
     },
     "sections": [
       {
@@ -84,8 +84,8 @@
         "alt": "Factorial's home page"
       },
       {
-        "src": "/clientes/factorial-evento.jpg",
-        "alt": "A Factorial event"
+        "src": "/clientes/factorial-finanzas.jpg",
+        "alt": "Factorial's finance module"
       },
       {
         "src": "/clientes/factorial-valla.jpg",

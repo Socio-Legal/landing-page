@@ -180,6 +180,7 @@ export const TestimonialCase: FC<TestimonialCaseProps> = ({ client }) => {
                 alt={t("common:testimonials.imageAlt", { client: summary.client })}
                 fill
                 priority
+                unoptimized
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />
@@ -222,7 +223,7 @@ export const TestimonialCase: FC<TestimonialCaseProps> = ({ client }) => {
           <div className={gallery.length > 2 ? "grid gap-4 md:grid-cols-3" : "grid gap-4 md:grid-cols-2"}>
             {gallery.map((g) => (
               <div key={g.src} className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-                <Image src={g.src} alt={g.alt} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+                <Image src={g.src} alt={g.alt} fill unoptimized sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
               </div>
             ))}
           </div>
@@ -242,7 +243,7 @@ export const TestimonialCase: FC<TestimonialCaseProps> = ({ client }) => {
                   <figure key={u.title}>
                     {u.image ? (
                       <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-border">
-                        <Image src={u.image} alt="" aria-hidden fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover object-top" />
+                        <Image src={u.image} alt="" aria-hidden fill unoptimized sizes="(max-width: 768px) 100vw, 33vw" className="object-cover object-top" />
                       </div>
                     ) : null}
                     <figcaption className={u.image ? "mt-4" : ""}>
@@ -296,7 +297,7 @@ export const TestimonialCase: FC<TestimonialCaseProps> = ({ client }) => {
               >
                 {foto ? (
                   <>
-                    <Image src={foto} alt="" aria-hidden fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+                    <Image src={foto} alt="" aria-hidden fill unoptimized sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
                     <div className="absolute inset-0 bg-[rgba(13,18,30,0.45)]" />
                   </>
                 ) : (
