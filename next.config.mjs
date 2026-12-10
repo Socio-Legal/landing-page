@@ -187,8 +187,12 @@ const nextConfig = {
     ];
   },
 
+  // Sin el optimizador de Vercel (/_next/image): con la cuota agotada responde
+  // 402 y la imagen sale rota. lib/image-loader.ts sirve variantes WebP ya
+  // generadas (scripts/imagenes-web.mjs) o el archivo tal cual.
   images: {
-    formats: ["image/avif", "image/webp"],
+    loader: "custom",
+    loaderFile: "./lib/image-loader.ts",
     remotePatterns: [
       {
         protocol: "https",
