@@ -21,6 +21,15 @@ const JSON_DIR = path.join(ROOT, "content-migration/recursos");
 const MDX_DIR = path.join(ROOT, "content/glosario-societario");
 const BASE = process.argv[2]?.replace(/\/$/, "");
 
+/**
+ * Correcciones jurídicas y de datos sobre el texto original, revisadas una a
+ * una: se aplican a la copia de WordPress antes de comparar, así que cualquier
+ * otro cambio sigue haciendo fallar la comprobación.
+ */
+const CORRECCIONES = JSON.parse(
+  fs.readFileSync(path.join(ROOT, "content-migration/correcciones-glosario.json"), "utf8"),
+);
+
 const ENTIDADES = { amp: "&", lt: "<", gt: ">", quot: '"', nbsp: " ", hellip: "…", laquo: "«", raquo: "»" };
 const decode = (s) =>
   s
@@ -85,13 +94,23 @@ for (const archivo of fs.readdirSync(JSON_DIR).filter((f) => f.endsWith(".json")
   if (!m) {
     fallo("faltan las marcas de texto original");
   } else {
-    const a = compacto(textoHtml(orig.html));
+    let a = compacto(textoHtml(orig.html));
+    const correccion = CORRECCIONES[orig.slug];
+    for (const c of correccion?.cambios ?? []) {
+      const de = compacto(textoMdx(c.original));
+      if (!a.includes(de)) fallo(`la corrección «${c.original.slice(0, 50)}…» no está en el original`);
+      a = a.replace(de, compacto(textoMdx(c.corregido)));
+    }
     const b = compacto(textoMdx(m[1]));
     if (a !== b) fallo(`el texto difiere: ${primeraDiferencia(a, b)}`);
-    else console.log(`  ✓ slug, H1 y texto idénticos (${a.length} caracteres sin espacios)`);
+    else
+      console.log(
+        `  ✓ slug, H1 y texto ${correccion ? `idénticos salvo ${correccion.cambios.length} corrección(es)` : "idénticos"} (${a.length} caracteres sin espacios)`,
+      );
   }
 
-  if (data.publicado !== orig.publicado || data.modificado !== orig.modificado) fallo("fechas distintas de las originales");
+  const modificado = CORRECCIONES[orig.slug]?.fecha ?? orig.modificado;
+  if (data.publicado !== orig.publicado || data.modificado !== modificado) fallo("fechas distintas de las esperadas");
   if (data.description.length < 140 || data.description.length > 155)
     fallo(`description de ${data.description.length} caracteres`);
 
